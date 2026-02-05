@@ -145,7 +145,8 @@ class MuseTalkService:
             unet_model_path=self.model_path,
             vae_type=self.vae_type,
             unet_config=self.unet_config,
-            device=self.device
+            device=self.device,
+            musetalk_root=self.musetalk_dir
         )
         
         # Set timesteps
